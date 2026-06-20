@@ -1,0 +1,405 @@
+/* ===========================
+   GOOGLE RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#312e81);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+/* ===========================
+      MAIN CONTAINER
+=========================== */
+
+.container{
+
+    width:1100px;
+
+    display:grid;
+
+    grid-template-columns:420px 1fr;
+
+    gap:35px;
+
+}
+
+/* ===========================
+      MUSIC CARD
+=========================== */
+
+.music-card{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    color:white;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+
+}
+
+.music-card h1{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+    font-size:28px;
+
+}
+
+/* ===========================
+      ALBUM
+=========================== */
+
+.album{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.album img{
+
+    width:280px;
+
+    height:280px;
+
+    border-radius:20px;
+
+    object-fit:cover;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.4);
+
+    transition:.4s;
+
+}
+
+.album img:hover{
+
+    transform:scale(1.03);
+
+}
+
+/* ===========================
+      SONG DETAILS
+=========================== */
+
+.song-details{
+
+    margin-top:25px;
+
+    text-align:center;
+
+}
+
+.song-details h2{
+
+    font-size:26px;
+
+    margin-bottom:8px;
+
+}
+
+.song-details p{
+
+    color:#d1d5db;
+
+}
+
+/* ===========================
+      PROGRESS
+=========================== */
+
+.progress-container{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin:30px 0;
+
+}
+
+.progress-container span{
+
+    width:45px;
+
+    text-align:center;
+
+    font-size:14px;
+
+}
+
+#progress{
+
+    flex:1;
+
+    cursor:pointer;
+
+}
+
+/* ===========================
+      CONTROLS
+=========================== */
+
+.controls{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+}
+
+.controls button{
+
+    width:65px;
+
+    height:65px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    font-size:22px;
+
+    transition:.3s;
+
+}
+
+.controls button:hover{
+
+    transform:translateY(-5px);
+
+}
+
+#play{
+
+    background:#38bdf8;
+
+    color:white;
+
+}
+
+#prev,#next{
+
+    background:white;
+
+}
+
+/* ===========================
+      EXTRA BUTTONS
+=========================== */
+
+.extra-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-top:25px;
+
+}
+
+.extra-buttons button{
+
+    width:50px;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    background:rgba(255,255,255,.15);
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.extra-buttons button:hover{
+
+    background:#38bdf8;
+
+}
+
+/* ===========================
+      VOLUME
+=========================== */
+
+.volume-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-top:30px;
+
+}
+
+.volume-box i{
+
+    font-size:22px;
+
+}
+
+#volume{
+
+    flex:1;
+
+}
+
+/* ===========================
+      PLAYLIST
+=========================== */
+
+.playlist-card{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:25px;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    padding:30px;
+
+    color:white;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+
+}
+
+.playlist-card h2{
+
+    margin-bottom:25px;
+
+}
+
+#playlist{
+
+    list-style:none;
+
+}
+
+#playlist li{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px;
+
+    border-radius:12px;
+
+    margin-bottom:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    background:rgba(255,255,255,.05);
+
+}
+
+#playlist li:hover{
+
+    background:#38bdf8;
+
+    transform:translateX(8px);
+
+}
+
+#playlist li.active{
+
+    background:#2563eb;
+
+}
+
+/* ===========================
+      SLIDERS
+=========================== */
+
+input[type=range]{
+
+    accent-color:#38bdf8;
+
+}
+
+/* ===========================
+      MOBILE
+=========================== */
+
+@media(max-width:900px){
+
+.container{
+
+    grid-template-columns:1fr;
+
+}
+
+.music-card{
+
+    order:2;
+
+}
+
+.playlist-card{
+
+    order:1;
+
+}
+
+.album img{
+
+    width:240px;
+
+    height:240px;
+
+}
+
+}

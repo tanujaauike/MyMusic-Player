@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MyMusic Player</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT PLAYER -->
+    <div class="music-card">
+
+        <h1>🎵 Music Player</h1>
+
+        <div class="album">
+
+            <img id="cover"
+            src="images/cover1.jpg"
+            alt="Album Cover">
+
+        </div>
+
+        <div class="song-details">
+
+            <h2 id="title">Stomp Drum Percussion</h2>
+
+            <p id="artist">EnergySound</p>
+
+        </div>
+
+        <div class="progress-container">
+
+            <span id="currentTime">0:00</span>
+
+            <input
+            type="range"
+            id="progress"
+            value="0"
+            min="0">
+
+            <span id="duration">0:00</span>
+
+        </div>
+
+        <div class="controls">
+
+            <button id="prev">
+
+                <i class="fa-solid fa-backward"></i>
+
+            </button>
+
+            <button id="play">
+
+                <i class="fa-solid fa-play"></i>
+
+            </button>
+
+            <button id="next">
+
+                <i class="fa-solid fa-forward"></i>
+
+            </button>
+
+        </div>
+
+        <div class="extra-buttons">
+
+            <button id="shuffle">
+
+                <i class="fa-solid fa-shuffle"></i>
+
+            </button>
+
+            <button id="repeat">
+
+                <i class="fa-solid fa-repeat"></i>
+
+            </button>
+
+            <button id="favorite">
+
+                <i class="fa-regular fa-heart"></i>
+
+            </button>
+
+        </div>
+
+        <div class="volume-box">
+
+            <i class="fa-solid fa-volume-high"></i>
+
+            <input
+            type="range"
+            id="volume"
+            min="0"
+            max="1"
+            step="0.1"
+            value="1">
+
+        </div>
+
+    </div>
+
+
+    <!-- PLAYLIST -->
+
+    <div class="playlist-card">
+
+        <h2>
+
+            Playlist
+
+        </h2>
+
+        <ul id="playlist">
+
+        </ul>
+
+    </div>
+
+</div>
+
+<audio id="audio"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
